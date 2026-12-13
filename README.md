@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## I'm a Student, Developer, and Photographer!!
+## I'm an Engineer, and Photographer!!
 
 - 🔭 I’m currently working on a [Medical Clinic Management Suite][current]
 - 🌱 I’m currently learning: [Swift](https://developer.apple.com/swift/)
@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: [Email](rheshav.maharaj@outlook.com)
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I love travelling to exciting spots to take photos and creating abstract art from it
-- 🥅 2022 Goals: Contribute to open source projects and build software to be used in businesses
+- 🥅 2027 Goals: Contribute to open source projects and build software to be used in businesses
 
 ### Connect with me:
 
